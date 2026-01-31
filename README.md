@@ -1,5 +1,9 @@
 # Human Flow Analysis Project
 
+A. Approaches
+A-1. Data based
+A-2. Model based
+
 Analysis of human flow patterns in Seoul, focusing on:
 1. COVID-19 impact on urban mobility
 2. Identifying trendy locations
